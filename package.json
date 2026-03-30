@@ -1,0 +1,20 @@
+{
+  "name": "stacksminimint-protocol",
+  "version": "0.1.0",
+  "description": "Protocol layer for StacksMinimint - Core blockchain interactions and contract utilities",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "keywords": ["stacks", "nft", "protocol", "blockchain", "minimint"],
+  "author": "AdekunleBamz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AdekunleBamz/stacksminimint-protocol.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
