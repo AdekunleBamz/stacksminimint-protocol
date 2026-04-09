@@ -1,6 +1,6 @@
 {
   "name": "stacksminimint-protocol",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Protocol layer for StacksMinimint - Core blockchain interactions and contract utilities",
   "main": "index.js",
   "types": "index.d.ts",
@@ -18,8 +18,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/AdekunleBamz/stacksminimint-protocol.git"
+    "url": "git+https://github.com/AdekunleBamz/StacksMinimint.git"
   },
+  "bugs": {
+    "url": "https://github.com/AdekunleBamz/StacksMinimint/issues"
+  },
+  "homepage": "https://github.com/AdekunleBamz/StacksMinimint#readme",
   "publishConfig": {
     "access": "public"
   }
